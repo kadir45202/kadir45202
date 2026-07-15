@@ -17,13 +17,13 @@
 ```bash
 ┌─(kadir@github)─[~]
 └─$ whoami
-> Düşük seviye kod ve web meraklısı bir yazılımcı 🦉
+> Cloud ve web meraklısı bir yazılımcı 🦉
 
 ┌─(kadir@github)─[~]
 └─$ cat about.txt
 > C/C++ ile sistem programlama temellerini öğrenirken
 > web ve yapay zeka projeleri geliştiriyorum.
-> İlgi alanlarım: web güvenliği, low-level programlama
+> İlgi alanlarım: web güvenliği, high-level programlama
 > ve mobil uygulamalar.
 
 ┌─(kadir@github)─[~]

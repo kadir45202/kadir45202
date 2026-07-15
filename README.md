@@ -8,7 +8,7 @@
 <!-- ===================== ÜST: YAZAN YAZI ANİMASYONU ===================== -->
 <p align="center">
   <a href="https://github.com/kadir45202">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=33FF66&center=true&vCenter=true&width=600&lines=Merhaba%2C+ben+Kadir+%F0%9F%91%8B;42+%C4%B0stanbul+%C3%96%C4%9Frencisi;C+%7C+C%2B%2B+%7C+Web+%7C+Yapay+Zeka" alt="typing" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=33FF66&center=true&vCenter=true&width=600&lines=Merhaba%2C+ben+Kadir+%F0%9F%91%8B;Yaz%C4%B1l%C4%B1m+Geli%C5%9Ftirici;C+%7C+C%2B%2B+%7C+Web+%7C+Yapay+Zeka" alt="typing" />
   </a>
 </p>
 
@@ -17,14 +17,14 @@
 ```bash
 ┌─(kadir@github)─[~]
 └─$ whoami
-> 42 İstanbul öğrencisi · düşük seviye kod ve web meraklısı 🦉
+> Düşük seviye kod ve web meraklısı bir yazılımcı 🦉
 
 ┌─(kadir@github)─[~]
 └─$ cat about.txt
-> 42 İstanbul'da yazılım eğitimi alıyorum. C/C++ ile sistem
-> programlama temellerini öğrenirken web ve yapay zeka
-> projeleri geliştiriyorum. İlgi alanlarım: web güvenliği,
-> low-level programlama ve mobil uygulamalar.
+> C/C++ ile sistem programlama temellerini öğrenirken
+> web ve yapay zeka projeleri geliştiriyorum.
+> İlgi alanlarım: web güvenliği, low-level programlama
+> ve mobil uygulamalar.
 
 ┌─(kadir@github)─[~]
 └─$ ls skills/

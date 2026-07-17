@@ -51,13 +51,6 @@
   <img src="https://img.shields.io/badge/Git-0C120C?style=for-the-badge&logo=git&logoColor=33FF66" />
 </p>
 
-<!-- ===================== CANLI İSTATİSTİK KARTLARI ===================== -->
-<!-- Bu kartlar GitHub verilerinle OTOMATİK doldurulur -->
-<p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=kadir45202&show_icons=true&hide_border=false&title_color=33FF66&text_color=8FDF8F&icon_color=33FF66&bg_color=0C120C&border_color=1C3D1C" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kadir45202&layout=compact&hide_border=false&title_color=33FF66&text_color=8FDF8F&bg_color=0C120C&border_color=1C3D1C" />
-</p>
-
 <!-- ===================== COMMIT SERİSİ (STREAK) ===================== -->
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=kadir45202&theme=dark&hide_border=false&background=0C120C&border=1C3D1C&stroke=33FF66&ring=33FF66&fire=33FF66&currStreakLabel=33FF66&sideLabels=8FDF8F&dates=4A6A4A&currStreakNum=FFFFFF&sideNums=FFFFFF" />

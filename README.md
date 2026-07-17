@@ -51,11 +51,6 @@
   <img src="https://img.shields.io/badge/Git-0C120C?style=for-the-badge&logo=git&logoColor=33FF66" />
 </p>
 
-<!-- ===================== COMMIT SERİSİ (STREAK) ===================== -->
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=kadir45202&theme=dark&hide_border=false&background=0C120C&border=1C3D1C&stroke=33FF66&ring=33FF66&fire=33FF66&currStreakLabel=33FF66&sideLabels=8FDF8F&dates=4A6A4A&currStreakNum=FFFFFF&sideNums=FFFFFF" />
-</p>
-
 <!-- ===================== ZİYARETÇİ SAYACI ===================== -->
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=kadir45202&label=Profil+Ziyaret%C3%A7isi&color=0C120C&style=flat-square" />
